@@ -1,0 +1,1 @@
+This project used ML models to predict student's exam results. The models used are Linear Regression, KNN Regression, Random Forest, SVM and Gradient Boosting Regression. We compared the models performances using MAE, and Linear Regression appears to be the best model for this data set.
